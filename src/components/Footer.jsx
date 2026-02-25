@@ -9,7 +9,7 @@ const Footer = () => {
           <a href="https://github.com/freyds188" target="_blank" rel="noreferrer" className="hover:text-accent transition-colors">
             <FiGithub />
           </a>
-          <a href="mailto:fradesaldrin18@gmail.com" target="_blank" rel="noreferrer" className="hover:text-accent transition-colors">
+          <a href="https://mail.google.com/mail/?view=cm&fs=1&to=fradesaldrin18@gmail.com" target="_blank" rel="noreferrer" className="hover:text-accent transition-colors">
             <FiMail />
           </a>
         </div>
@@ -19,3 +19,4 @@ const Footer = () => {
 };
 
 export default Footer;
+
