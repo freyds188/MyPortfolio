@@ -1,4 +1,4 @@
-import { FiGithub, FiLinkedin } from "react-icons/fi";
+import { FiGithub, FiMail, FiLinkedin } from "react-icons/fi";
 
 const Footer = () => {
   return (
@@ -9,8 +9,8 @@ const Footer = () => {
           <a href="https://github.com/freyds188" target="_blank" rel="noreferrer" className="hover:text-accent transition-colors">
             <FiGithub />
           </a>
-          <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noreferrer" className="hover:text-accent transition-colors">
-            <FiLinkedin />
+          <a href="mailto:fradesaldrin18@gmail.com" target="_blank" rel="noreferrer" className="hover:text-accent transition-colors">
+            <FiMail />
           </a>
         </div>
       </div>

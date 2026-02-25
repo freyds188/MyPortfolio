@@ -37,13 +37,6 @@ const Projects = () => {
                   </span>
                 ))}
               </div>
-
-              <div className="mt-5 flex items-center gap-3">
-              
-                <a href={project.github} target="_blank" rel="noreferrer" className="btn-secondary">
-                  <FiGithub /> GitHub
-                </a>
-              </div>
             </div>
           </motion.article>
         ))}

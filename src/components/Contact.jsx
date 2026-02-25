@@ -1,10 +1,9 @@
 import { motion } from "framer-motion";
-import { FiGithub, FiLinkedin, FiMail, FiFacebook } from "react-icons/fi";
+import { FiGithub, FiMail, FiFacebook } from "react-icons/fi";
 import Section from "./Section";
 
 const socials = [
   { icon: FiGithub, href: "https://github.com/freyds188", label: "GitHub" },
-  { icon: FiLinkedin, href: "https://linkedin.com/in/yourusername", label: "LinkedIn" },
   { icon: FiFacebook, href: "https://facebook.com/drin.eighteen", label: "Facebook" },
   { icon: FiMail, href: "mailto:fradesaldrin18@gmail.com", label: "Email" }
 ];
